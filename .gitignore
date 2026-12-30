@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments
+venv/
+.env
+.venv/
+
+# Large datasets (only sample CSV committed)
+data/raw/university_fee_transactions_full.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/
