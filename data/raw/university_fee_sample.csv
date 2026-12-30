@@ -1,0 +1,501 @@
+transaction_id,timestamp,student_id,department,fee_type,channel,bank,challan_id,payer_account,amount_pkr,is_duplicate_challan,students_per_payer_acc,refund_requested,hours_to_refund,is_new_device,ip_mismatch,txn_count_24h,fraud_pattern,is_fraud
+TXN-007925,2026-02-19 07:01:29,STU-1185,Agronomy,Tuition,MobileApp,HBL,CHL-007925,ACC-70895,50537.78,False,1,False,,False,False,1,None,0
+TXN-011816,2026-06-23 00:15:53,STU-0141,IT,Library,Card,Meezan,CHL-011816,ACC-16657,1921.34,False,1,False,,True,False,3,None,0
+TXN-015288,2026-03-11 07:12:05,STU-1111,CS,Tuition,BankChallan,Allied,CHL-015288,ACC-48144,26174.93,False,1,False,,False,False,1,None,0
+TXN-020179,2026-04-08 09:20:56,STU-0469,Agronomy,Tuition,MobileApp,NBP,CHL-020179,ACC-42664,39570.88,False,1,False,,False,False,1,None,0
+TXN-001084,2026-04-11 01:47:16,STU-0045,IT,Library,WebPortal,UBL,CHL-001084,ACC-53537,1327.21,False,1,False,,False,False,1,None,0
+TXN-015766,2026-02-23 15:30:33,STU-1034,Data Science,Tuition,Card,HBL,CHL-015766,ACC-90046,18064.89,False,1,False,,False,False,2,None,0
+TXN-014614,2026-02-11 13:17:27,STU-1068,CS,Tuition,MobileApp,Allied,CHL-014614,ACC-73741,43682.31,False,1,False,,False,False,3,None,0
+TXN-013174,2026-04-03 11:10:40,STU-1005,Agronomy,Exam,MobileApp,Allied,CHL-013174,ACC-61806,6009.86,False,1,False,,False,False,3,None,0
+TXN-015986,2026-01-25 08:36:24,STU-0876,Business,Tuition,WebPortal,UBL,CHL-015986,ACC-78092,32564.54,False,1,False,,False,False,1,None,0
+TXN-011474,2026-03-10 12:51:10,STU-0261,Data Science,Exam,MobileApp,NBP,CHL-011474,ACC-13861,5008.22,False,1,False,,False,False,2,None,0
+TXN-002149,2026-06-03 17:12:45,STU-0337,CS,Hostel,WebPortal,HBL,CHL-002149,ACC-58515,12199.15,False,1,False,,False,False,1,None,0
+TXN-019980,2026-01-26 04:48:57,STU-1161,Data Science,Tuition,MobileApp,UBL,CHL-019950,ACC-38968,36419.71,True,1,False,,False,False,3,Duplicate_Challan,1
+TXN-005286,2026-02-17 16:00:10,STU-0402,Agronomy,Lab,BankChallan,HBL,CHL-005286,ACC-51216,4936.53,False,1,False,,True,False,1,None,0
+TXN-012700,2026-05-18 09:05:31,STU-0182,IT,Tuition,BankChallan,Meezan,CHL-012700,ACC-16539,42253.16,False,1,False,,True,False,4,None,0
+TXN-021620,2026-01-19 06:13:34,STU-0629,IT,Transport,BankChallan,UBL,CHL-021620,ACC-84070,8943.62,False,1,False,,False,False,2,None,0
+TXN-009501,2026-04-06 08:44:19,STU-0560,Agronomy,Tuition,BankChallan,Allied,CHL-009501,ACC-69560,35236.01,False,1,False,,True,False,2,None,0
+TXN-015729,2026-06-01 16:25:52,STU-0486,Business,Transport,WebPortal,Meezan,CHL-015729,ACC-34152,7376.49,False,1,False,,False,False,2,None,0
+TXN-014356,2026-06-01 05:50:47,STU-0350,IT,Transport,MobileApp,MCB,CHL-014356,ACC-50382,8772.89,False,1,False,,False,False,2,None,0
+TXN-020435,2026-02-16 09:35:19,STU-0206,Biotech,Hostel,MobileApp,Meezan,CHL-020435,ACC-22212,20613.27,False,1,False,,False,False,3,None,0
+TXN-004630,2026-02-19 10:43:01,STU-1000,Biotech,Tuition,BankChallan,UBL,CHL-004630,ACC-30977,30906.16,False,1,False,,False,False,1,None,0
+TXN-020762,2026-02-25 11:31:35,STU-0866,Business,Tuition,WebPortal,MCB,CHL-020762,ACC-26949,34978.47,False,1,False,,False,False,1,None,0
+TXN-008092,2026-03-03 12:49:49,STU-0376,IT,Exam,MobileApp,HBL,CHL-008092,ACC-72804,4567.52,False,1,False,,False,False,1,None,0
+TXN-003214,2026-02-17 15:03:41,STU-0605,CS,Exam,WebPortal,Meezan,CHL-003214,ACC-81419,5161.94,False,1,False,,True,False,2,None,0
+TXN-012606,2026-01-16 23:54:22,STU-0929,Agronomy,Tuition,BankChallan,Allied,CHL-012606,ACC-23975,36662.27,False,1,False,,False,False,3,None,0
+TXN-006796,2026-03-28 01:40:31,STU-0037,Biotech,Tuition,MobileApp,HBL,CHL-006796,ACC-57655,41990.33,False,1,False,,False,False,1,None,0
+TXN-012894,2026-05-17 21:54:34,STU-0428,Biotech,Tuition,Card,Meezan,CHL-012894,ACC-47303,40774.0,False,1,False,,False,False,3,None,0
+TXN-023788,2026-03-10 23:30:35,STU-0064,Agronomy,Library,Card,NBP,CHL-023788,ACC-71867,2557.22,False,1,False,,False,False,1,None,0
+TXN-007838,2026-03-30 01:37:37,STU-0992,Agronomy,Exam,WebPortal,UBL,CHL-007838,ACC-33444,4295.57,False,1,False,,False,False,2,None,0
+TXN-005135,2026-04-28 21:34:56,STU-0209,IT,Lab,MobileApp,Meezan,CHL-005135,ACC-14753,4985.3,False,1,False,,False,False,2,None,0
+TXN-022384,2026-01-04 00:01:24,STU-0421,IT,Tuition,WebPortal,HBL,CHL-022384,ACC-76543,25144.99,False,1,False,,False,False,3,None,0
+TXN-012000,2026-04-13 10:49:45,STU-0036,Agronomy,Hostel,MobileApp,Allied,CHL-012000,ACC-47449,18774.33,False,1,False,,True,False,1,None,0
+TXN-019026,2026-06-09 05:19:15,STU-1055,Biotech,Tuition,MobileApp,HBL,CHL-019026,ACC-16872,37075.6,False,1,False,,False,True,2,None,0
+TXN-022207,2026-05-22 20:03:12,STU-0805,Agronomy,Lab,MobileApp,Allied,CHL-022207,ACC-56830,5407.25,False,1,False,,False,False,2,None,0
+TXN-022753,2026-03-31 08:56:35,STU-0140,CS,Hostel,MobileApp,HBL,CHL-022753,ACC-95146,19380.76,False,1,False,,False,False,2,None,0
+TXN-002191,2026-03-15 19:07:26,STU-0742,CS,Hostel,MobileApp,UBL,CHL-002191,ACC-49456,16843.49,False,1,False,,False,False,3,None,0
+TXN-010848,2026-06-16 06:32:02,STU-0923,IT,Tuition,WebPortal,Meezan,CHL-010848,ACC-21475,38325.52,False,1,False,,False,False,4,None,0
+TXN-014739,2026-01-13 18:28:09,STU-0123,CS,Tuition,WebPortal,Meezan,CHL-014739,ACC-82630,31939.75,False,1,False,,False,False,5,None,0
+TXN-020736,2026-01-21 01:07:46,STU-0666,Business,Exam,MobileApp,UBL,CHL-020736,ACC-59085,3644.47,False,1,False,,True,False,4,None,0
+TXN-016088,2026-06-26 00:57:13,STU-0601,CS,Tuition,WebPortal,NBP,CHL-016088,ACC-49968,43836.57,False,1,False,,False,False,3,None,0
+TXN-002772,2026-05-08 01:02:34,STU-0668,Data Science,Exam,Card,Allied,CHL-002772,ACC-86901,1908.17,False,1,False,,False,False,3,None,0
+TXN-023608,2026-02-05 14:34:05,STU-0496,Business,Exam,MobileApp,Allied,CHL-023608,ACC-78279,5085.07,False,1,False,,False,False,1,None,0
+TXN-012313,2026-02-24 10:45:11,STU-0119,Data Science,Exam,WebPortal,UBL,CHL-012313,ACC-82234,4114.53,False,1,False,,True,False,1,None,0
+TXN-000075,2026-05-04 13:35:09,STU-0100,Agronomy,Tuition,MobileApp,MCB,CHL-000075,ACC-81006,26218.45,False,1,False,,False,False,2,None,0
+TXN-005058,2026-04-07 21:12:02,STU-1041,Data Science,Exam,WebPortal,UBL,CHL-005058,ACC-18300,4055.82,False,1,False,,False,False,2,None,0
+TXN-003787,2026-02-26 22:40:53,STU-0233,Business,Tuition,Card,Meezan,CHL-003787,ACC-55251,36957.24,False,1,False,,False,False,2,None,0
+TXN-023301,2026-02-06 09:29:33,STU-0156,Data Science,Hostel,BankChallan,NBP,CHL-023301,ACC-86855,18671.95,False,1,False,,False,False,2,None,0
+TXN-012457,2026-06-22 15:30:51,STU-1107,Biotech,Lab,WebPortal,UBL,CHL-012457,ACC-46280,6342.7,False,1,False,,False,False,2,None,0
+TXN-004782,2026-06-01 23:29:08,STU-0243,IT,Library,BankChallan,Meezan,CHL-004782,ACC-59578,1767.58,False,1,False,,False,False,4,None,0
+TXN-014298,2026-01-06 05:43:15,STU-0196,IT,Exam,BankChallan,NBP,CHL-014298,ACC-81817,4337.22,False,1,False,,False,False,2,None,0
+TXN-007080,2026-05-12 20:34:45,STU-0983,CS,Tuition,WebPortal,Meezan,CHL-007080,ACC-98579,38082.09,False,1,False,,False,False,2,None,0
+TXN-023774,2026-01-28 14:41:53,STU-0195,Agronomy,Lab,WebPortal,MCB,CHL-023774,ACC-76089,4983.46,False,1,False,,False,False,5,None,0
+TXN-004820,2026-06-13 13:15:31,STU-1124,Biotech,Tuition,BankChallan,MCB,CHL-004820,ACC-74990,25263.94,False,1,False,,False,False,3,None,0
+TXN-017601,2026-03-12 21:28:08,STU-0250,IT,Tuition,MobileApp,Meezan,CHL-017601,ACC-19691,43203.47,False,1,False,,False,False,2,None,0
+TXN-000259,2026-02-01 12:47:59,STU-0117,Biotech,Tuition,Card,NBP,CHL-000259,ACC-35094,44627.67,False,1,False,,False,False,2,None,0
+TXN-020136,2026-06-13 07:18:23,STU-0685,IT,Tuition,MobileApp,NBP,CHL-020136,ACC-56949,35226.2,False,1,False,,False,False,2,None,0
+TXN-016765,2026-01-25 02:26:14,STU-0388,Biotech,Tuition,MobileApp,UBL,CHL-016765,ACC-43007,35908.42,False,1,False,,False,False,2,None,0
+TXN-006647,2026-04-19 18:36:27,STU-0863,Biotech,Hostel,WebPortal,Allied,CHL-006647,ACC-10419,12816.6,False,1,False,,False,False,1,None,0
+TXN-019113,2026-04-23 07:19:12,STU-0356,Business,Tuition,Card,Allied,CHL-019113,ACC-95476,38343.45,False,1,False,,False,False,1,None,0
+TXN-017491,2026-05-23 15:31:21,STU-0266,Agronomy,Exam,MobileApp,Meezan,CHL-017491,ACC-80738,5425.49,False,1,False,,False,True,1,None,0
+TXN-018600,2026-04-13 14:20:05,STU-0808,IT,Tuition,WebPortal,HBL,CHL-018600,ACC-96459,37595.73,False,1,False,,False,False,3,None,0
+TXN-003118,2026-06-06 02:11:03,STU-0677,IT,Tuition,WebPortal,Meezan,CHL-003118,ACC-40160,27333.83,False,1,False,,False,False,1,None,0
+TXN-007431,2026-05-12 10:44:53,STU-0287,Data Science,Hostel,BankChallan,Meezan,CHL-007431,ACC-34204,16532.89,False,1,False,,False,False,1,None,0
+TXN-018815,2026-05-07 04:00:17,STU-0547,Business,Tuition,MobileApp,UBL,CHL-018815,ACC-13190,37241.33,False,1,False,,False,False,1,None,0
+TXN-023461,2026-06-11 16:22:21,STU-0532,Agronomy,Tuition,MobileApp,HBL,CHL-023461,ACC-14244,38096.35,False,1,False,,False,False,1,None,0
+TXN-003840,2026-04-11 17:12:10,STU-0963,Biotech,Tuition,Card,HBL,CHL-003840,ACC-66975,29586.67,False,1,True,1.49,False,False,2,Rapid_Refund,1
+TXN-018231,2026-05-27 22:22:02,STU-0932,Data Science,Tuition,MobileApp,UBL,CHL-018231,ACC-46117,38852.52,False,1,False,,False,True,1,None,0
+TXN-012194,2026-01-26 03:05:02,STU-0286,CS,Hostel,MobileApp,Meezan,CHL-012194,ACC-30084,18654.53,False,1,False,,True,False,2,None,0
+TXN-010652,2026-05-19 13:03:02,STU-0074,CS,Tuition,Card,HBL,CHL-010652,ACC-22139,48222.49,False,1,False,,False,False,4,None,0
+TXN-007115,2026-04-23 02:01:35,STU-0715,Agronomy,Tuition,BankChallan,UBL,CHL-007115,ACC-88180,38380.42,False,1,False,,False,False,1,None,0
+TXN-018635,2026-01-26 18:34:45,STU-0202,Data Science,Tuition,MobileApp,UBL,CHL-018635,ACC-75748,30983.95,False,1,False,,False,False,2,None,0
+TXN-015210,2026-02-28 01:48:13,STU-1062,IT,Tuition,WebPortal,HBL,CHL-015210,ACC-47325,31517.83,False,1,False,,False,False,1,None,0
+TXN-010344,2026-05-14 18:51:23,STU-0219,Data Science,Exam,WebPortal,Allied,CHL-010344,ACC-43225,4255.8,False,1,False,,False,False,2,None,0
+TXN-021461,2026-03-27 23:06:37,STU-0038,Business,Hostel,WebPortal,MCB,CHL-021461,ACC-27491,15362.26,False,1,False,,False,False,3,None,0
+TXN-023795,2026-03-02 21:40:43,STU-0165,Biotech,Lab,MobileApp,NBP,CHL-023795,ACC-29859,5485.24,False,1,False,,False,False,1,Stealth_Fraud,1
+TXN-005355,2026-05-15 05:11:57,STU-0950,Biotech,Tuition,BankChallan,UBL,CHL-005355,ACC-46799,41441.89,False,1,False,,False,False,2,None,0
+TXN-001904,2026-02-14 17:06:56,STU-0085,Agronomy,Exam,MobileApp,UBL,CHL-001904,ACC-75533,6440.7,False,1,False,,False,False,1,None,0
+TXN-005571,2026-05-04 15:11:24,STU-0869,Biotech,Tuition,BankChallan,HBL,CHL-005571,ACC-18588,43421.97,False,1,False,,False,False,2,None,0
+TXN-019975,2026-03-30 09:33:23,STU-0929,CS,Library,MobileApp,HBL,CHL-019975,ACC-79546,1728.13,False,1,False,,False,True,2,None,0
+TXN-003055,2026-05-25 09:32:29,STU-0287,Data Science,Exam,BankChallan,Allied,CHL-003055,ACC-66750,2346.18,False,1,False,,False,False,3,None,0
+TXN-013071,2026-01-07 05:05:26,STU-0674,Agronomy,Tuition,MobileApp,HBL,CHL-013071,ACC-96607,46386.55,False,1,False,,False,False,2,None,0
+TXN-021308,2026-03-24 01:55:53,STU-0118,CS,Lab,Card,MCB,CHL-021308,ACC-17283,5303.2,False,1,False,,False,False,2,None,0
+TXN-016294,2026-04-03 07:23:40,STU-0760,Business,Library,MobileApp,UBL,CHL-016294,ACC-54064,2292.62,False,1,False,,False,True,1,None,0
+TXN-013669,2026-04-25 12:15:45,STU-0888,IT,Tuition,MobileApp,Allied,CHL-013669,ACC-58574,26450.05,False,1,False,,False,False,2,None,0
+TXN-005410,2026-04-02 09:22:20,STU-0448,Business,Exam,MobileApp,NBP,CHL-005410,ACC-22155,4325.96,False,1,False,,False,False,3,None,0
+TXN-010522,2026-06-07 10:54:44,STU-0218,Data Science,Tuition,WebPortal,Meezan,CHL-010522,ACC-58215,30257.07,False,1,False,,False,False,2,None,0
+TXN-008610,2026-03-12 09:23:00,STU-0703,Business,Library,MobileApp,HBL,CHL-008610,ACC-91940,1826.43,False,1,False,,True,True,1,None,0
+TXN-022498,2026-02-05 23:56:09,STU-1111,CS,Transport,MobileApp,NBP,CHL-022498,ACC-11386,9788.68,False,1,False,,False,False,4,None,0
+TXN-010688,2026-05-06 16:58:21,STU-1178,Business,Exam,WebPortal,HBL,CHL-010688,ACC-80787,3036.7,False,1,False,,False,False,3,None,0
+TXN-013435,2026-06-01 05:25:06,STU-0416,Biotech,Hostel,BankChallan,HBL,CHL-013435,ACC-21324,21221.57,False,1,False,,False,False,1,None,0
+TXN-000852,2026-05-25 06:24:05,STU-0478,IT,Transport,Card,UBL,CHL-000852,ACC-46394,8892.72,False,1,False,,False,False,3,None,0
+TXN-007404,2026-06-27 16:03:25,STU-0453,Agronomy,Lab,WebPortal,UBL,CHL-007404,ACC-72076,5885.26,False,1,False,,False,False,1,None,0
+TXN-005806,2026-03-28 19:07:05,STU-0167,IT,Tuition,WebPortal,HBL,CHL-005806,ACC-53917,25208.75,False,1,False,,False,False,3,None,0
+TXN-010297,2026-04-29 12:25:56,STU-1018,Business,Library,Card,Meezan,CHL-010297,ACC-50103,2501.12,False,1,False,,False,False,1,None,0
+TXN-007540,2026-03-08 15:54:57,STU-0468,Business,Tuition,WebPortal,UBL,CHL-007540,ACC-26161,17377.39,False,1,False,,False,False,2,None,0
+TXN-013965,2026-04-24 06:08:06,STU-0800,IT,Exam,MobileApp,Allied,CHL-013965,ACC-46831,3955.61,False,1,False,,False,False,2,None,0
+TXN-024618,2026-04-10 16:40:38,STU-0057,Data Science,Hostel,MobileApp,MCB,CHL-024618,ACC-40368,19759.42,False,1,False,,False,False,3,None,0
+TXN-009398,2026-03-28 01:11:40,STU-0361,Business,Lab,MobileApp,Allied,CHL-009398,ACC-81795,3900.72,False,1,False,,False,False,2,None,0
+TXN-011779,2026-02-27 21:01:49,STU-0422,Business,Tuition,WebPortal,UBL,CHL-011779,ACC-78167,30487.16,False,1,False,,False,False,1,None,0
+TXN-017827,2026-06-19 20:03:39,STU-0488,Business,Tuition,Card,Meezan,CHL-017827,ACC-24595,32384.4,False,1,False,,False,False,3,None,0
+TXN-020971,2026-06-25 22:54:34,STU-0631,Agronomy,Lab,BankChallan,UBL,CHL-020971,ACC-23764,3912.3,False,1,False,,False,False,1,None,0
+TXN-006377,2026-02-21 21:32:10,STU-0946,IT,Hostel,WebPortal,HBL,CHL-006377,ACC-79694,19558.67,False,1,False,,False,False,2,None,0
+TXN-018329,2026-06-13 02:52:53,STU-0581,Agronomy,Tuition,MobileApp,MCB,CHL-018329,ACC-13067,17184.83,False,1,False,,True,False,1,None,0
+TXN-016188,2026-04-06 05:16:00,STU-0890,CS,Tuition,WebPortal,Meezan,CHL-016188,ACC-29052,32420.81,False,1,False,,False,False,2,None,0
+TXN-004247,2026-03-10 03:38:32,STU-0856,Biotech,Transport,MobileApp,UBL,CHL-004247,ACC-50163,10030.63,False,1,False,,False,False,2,None,0
+TXN-010902,2026-06-11 00:50:09,STU-0358,CS,Tuition,MobileApp,Allied,CHL-010902,ACC-64666,26337.85,False,1,False,,False,False,1,None,0
+TXN-010966,2026-02-16 20:22:35,STU-0810,Business,Lab,MobileApp,NBP,CHL-010966,ACC-40136,6458.13,False,1,False,,False,True,1,None,0
+TXN-018932,2026-02-10 15:40:42,STU-0067,Biotech,Tuition,MobileApp,Meezan,CHL-018932,ACC-59503,35541.51,False,1,False,,False,False,4,None,0
+TXN-004404,2026-02-16 13:46:15,STU-0542,CS,Tuition,MobileApp,Allied,CHL-004404,ACC-79913,39443.64,False,1,False,,False,False,3,None,0
+TXN-005591,2026-04-23 19:37:45,STU-0148,IT,Tuition,BankChallan,NBP,CHL-005591,ACC-51972,23715.68,False,1,False,,False,False,2,None,0
+TXN-011159,2026-04-18 00:12:45,STU-1151,Biotech,Hostel,WebPortal,UBL,CHL-011159,ACC-35723,17482.7,False,1,False,,False,False,3,None,0
+TXN-018241,2026-01-26 20:59:24,STU-0488,Data Science,Exam,Card,MCB,CHL-018233,ACC-10858,4626.33,True,1,False,,False,False,3,Duplicate_Challan,1
+TXN-008713,2026-02-26 11:59:25,STU-1066,Business,Transport,MobileApp,HBL,CHL-008713,ACC-25316,5589.27,False,1,False,,False,False,2,None,0
+TXN-017999,2026-03-30 22:39:53,STU-0444,Data Science,Lab,WebPortal,NBP,CHL-017999,ACC-18575,6369.2,False,1,False,,True,False,2,None,0
+TXN-002362,2026-01-22 09:41:33,STU-1185,CS,Hostel,MobileApp,UBL,CHL-002362,ACC-46404,16076.41,False,1,False,,False,False,4,None,0
+TXN-004694,2026-01-14 13:31:05,STU-1065,Biotech,Lab,WebPortal,UBL,CHL-004694,ACC-35426,5693.71,False,1,False,,False,True,3,None,0
+TXN-002806,2026-02-25 22:01:33,STU-1197,Business,Tuition,Card,MCB,CHL-002806,ACC-50450,28855.61,False,1,False,,False,False,3,None,0
+TXN-003061,2026-03-10 20:06:49,STU-0824,CS,Lab,MobileApp,HBL,CHL-003061,ACC-62090,3870.34,False,1,False,,False,False,3,None,0
+TXN-000978,2026-04-14 01:01:05,STU-0202,IT,Tuition,BankChallan,HBL,CHL-000978,ACC-44488,31252.66,False,1,False,,False,False,5,None,0
+TXN-010457,2026-05-25 01:04:23,STU-0196,Agronomy,Tuition,WebPortal,UBL,CHL-010457,ACC-93211,32712.46,False,1,False,,False,False,1,None,0
+TXN-022040,2026-02-13 15:34:38,STU-0595,Agronomy,Exam,WebPortal,UBL,CHL-022040,ACC-36013,5527.57,False,1,False,,True,False,5,None,0
+TXN-005230,2026-02-23 22:56:44,STU-0388,Biotech,Lab,MobileApp,MCB,CHL-005230,ACC-80888,5392.54,False,1,False,,False,False,3,None,0
+TXN-020548,2026-03-26 10:39:00,STU-0766,CS,Tuition,WebPortal,HBL,CHL-020548,ACC-22697,33085.51,False,1,False,,False,False,3,None,0
+TXN-014275,2026-03-17 23:07:23,STU-0291,CS,Exam,BankChallan,MCB,CHL-014275,ACC-77583,4436.28,False,1,False,,False,False,3,None,0
+TXN-013012,2026-04-16 23:26:11,STU-0176,Data Science,Tuition,WebPortal,NBP,CHL-013012,ACC-10592,40412.89,False,1,False,,False,False,1,None,0
+TXN-014146,2026-05-27 15:27:49,STU-0168,CS,Tuition,BankChallan,Meezan,CHL-014146,ACC-12785,49719.88,False,1,False,,False,False,3,None,0
+TXN-004628,2026-01-27 14:50:07,STU-0254,Agronomy,Tuition,Card,Allied,CHL-004628,ACC-28459,31050.39,False,1,False,,False,False,1,None,0
+TXN-023290,2026-05-31 02:54:36,STU-0499,Biotech,Tuition,Card,Allied,CHL-023290,ACC-26546,35744.5,False,1,False,,False,False,3,None,0
+TXN-016975,2026-04-08 04:24:52,STU-0174,IT,Tuition,MobileApp,Allied,CHL-016975,ACC-19875,34055.25,False,1,False,,False,False,3,None,0
+TXN-014386,2026-04-21 16:48:32,STU-0683,Business,Lab,Card,Allied,CHL-014386,ACC-99005,7561.98,False,1,False,,False,False,1,None,0
+TXN-013624,2026-03-13 14:48:37,STU-1054,Data Science,Tuition,MobileApp,UBL,CHL-013624,ACC-82415,35954.63,False,1,False,,False,False,3,None,0
+TXN-013303,2026-02-22 09:15:57,STU-0806,CS,Tuition,Card,HBL,CHL-013303,ACC-63411,37417.18,False,1,False,,False,False,2,None,0
+TXN-010048,2026-05-22 23:28:49,STU-0300,IT,Hostel,BankChallan,NBP,CHL-010048,ACC-34241,18494.14,False,1,False,,False,False,2,None,0
+TXN-009257,2026-02-17 16:53:31,STU-0124,Business,Tuition,Card,HBL,CHL-009257,ACC-39663,38881.02,False,1,False,,False,False,6,None,0
+TXN-018970,2026-06-22 03:39:33,STU-0931,Business,Lab,MobileApp,Allied,CHL-018970,ACC-35067,4252.85,False,1,False,,False,False,2,None,0
+TXN-019620,2026-01-10 23:40:38,STU-0543,Data Science,Transport,WebPortal,HBL,CHL-019620,ACC-66840,11849.33,False,1,False,,True,False,4,None,0
+TXN-010250,2026-01-23 06:22:21,STU-0985,IT,Tuition,WebPortal,Allied,CHL-010250,ACC-62843,41457.39,False,1,False,,False,False,1,None,0
+TXN-022585,2026-05-06 15:42:18,STU-0672,Data Science,Tuition,WebPortal,MCB,CHL-022585,ACC-67469,38586.19,False,1,False,,False,False,1,None,0
+TXN-024326,2026-06-28 22:07:15,STU-0474,Business,Tuition,MobileApp,HBL,CHL-024326,ACC-24980,30194.49,False,1,False,,False,False,1,None,0
+TXN-000329,2026-01-26 10:15:08,STU-1070,IT,Tuition,MobileApp,HBL,CHL-000329,ACC-27296,39573.87,False,1,False,,False,False,2,None,0
+TXN-002919,2026-02-28 14:31:35,STU-1009,Agronomy,Tuition,WebPortal,HBL,CHL-002919,ACC-52710,41713.87,False,1,False,,False,False,1,None,0
+TXN-024762,2026-03-07 20:36:12,STU-0378,IT,Tuition,MobileApp,HBL,CHL-024762,ACC-46549,24627.45,False,1,False,,False,False,3,None,0
+TXN-024499,2026-01-10 09:57:27,STU-0108,Business,Tuition,MobileApp,UBL,CHL-024499,ACC-65191,21279.21,False,1,False,,False,False,2,None,0
+TXN-012666,2026-03-10 05:29:00,STU-0403,CS,Hostel,MobileApp,UBL,CHL-012666,ACC-23562,18789.42,False,1,False,,False,False,1,None,0
+TXN-005958,2026-02-01 09:22:18,STU-0063,Agronomy,Library,MobileApp,UBL,CHL-005958,ACC-72585,1787.85,False,1,False,,False,False,1,None,0
+TXN-019859,2026-01-14 08:43:00,STU-0518,IT,Lab,Card,Allied,CHL-019859,ACC-25191,4423.79,False,1,False,,False,False,2,None,0
+TXN-020730,2026-06-27 17:33:16,STU-0264,Biotech,Tuition,MobileApp,MCB,CHL-020730,ACC-45869,24740.51,False,1,False,,False,False,2,None,0
+TXN-005247,2026-04-13 19:38:27,STU-0211,Agronomy,Tuition,MobileApp,NBP,CHL-005247,ACC-81621,29749.79,False,1,False,,False,False,2,None,0
+TXN-022219,2026-02-21 15:48:46,STU-1035,Agronomy,Transport,MobileApp,Allied,CHL-022219,ACC-59781,5091.39,False,1,False,,False,False,1,None,0
+TXN-015405,2026-02-05 01:31:51,STU-0684,Data Science,Transport,BankChallan,Meezan,CHL-015405,ACC-34458,9775.62,False,1,True,0.58,False,False,2,Rapid_Refund,1
+TXN-016971,2026-01-21 21:27:50,STU-0260,IT,Exam,WebPortal,Allied,CHL-016971,ACC-64494,4229.03,False,1,False,,False,False,2,None,0
+TXN-021628,2026-02-17 16:48:20,STU-0166,Data Science,Tuition,WebPortal,UBL,CHL-021628,ACC-11665,30332.09,False,1,False,,False,False,3,None,0
+TXN-016490,2026-03-12 10:17:01,STU-1158,CS,Hostel,WebPortal,Allied,CHL-016490,ACC-71272,15816.72,False,1,False,,False,False,3,None,0
+TXN-002837,2026-02-08 19:07:59,STU-1196,IT,Tuition,Card,UBL,CHL-002837,ACC-53311,23623.78,False,1,False,,False,False,2,None,0
+TXN-009075,2026-01-26 10:58:59,STU-0170,Business,Tuition,WebPortal,NBP,CHL-009075,ACC-21521,26791.25,False,1,False,,False,False,2,None,0
+TXN-010868,2026-04-02 05:04:10,STU-0736,CS,Tuition,WebPortal,Meezan,CHL-010868,ACC-48726,39048.31,False,1,False,,False,False,1,None,0
+TXN-010893,2026-04-07 17:33:43,STU-0904,IT,Tuition,WebPortal,NBP,CHL-010893,ACC-25647,34163.38,False,1,False,,False,False,2,None,0
+TXN-002386,2026-06-25 14:34:23,STU-0633,Agronomy,Lab,WebPortal,MCB,CHL-002386,ACC-21310,3041.2,False,1,False,,True,False,3,None,0
+TXN-023116,2026-03-21 11:09:10,STU-0297,Business,Tuition,MobileApp,NBP,CHL-023116,ACC-41923,35873.03,False,1,False,,False,False,3,None,0
+TXN-016715,2026-05-07 08:34:12,STU-0139,CS,Hostel,Card,Allied,CHL-016715,ACC-88244,18370.92,False,1,False,,False,False,2,None,0
+TXN-002736,2026-02-03 22:12:32,STU-0782,Data Science,Exam,BankChallan,NBP,CHL-002736,ACC-99904,4663.87,False,5,False,,False,True,3,Shared_Payer_Account,1
+TXN-010024,2026-05-16 21:30:23,STU-0602,Data Science,Exam,WebPortal,Allied,CHL-010024,ACC-32156,4030.78,False,1,False,,False,False,2,None,0
+TXN-005813,2026-01-11 08:50:11,STU-0861,Agronomy,Tuition,WebPortal,Meezan,CHL-005813,ACC-96982,33951.31,False,1,False,,False,False,2,None,0
+TXN-001126,2026-06-01 20:18:06,STU-0168,Biotech,Tuition,WebPortal,Meezan,CHL-001126,ACC-53967,31833.31,False,1,False,,False,False,3,None,0
+TXN-013437,2026-01-04 20:21:17,STU-0724,IT,Tuition,MobileApp,Meezan,CHL-013437,ACC-85201,33506.45,False,1,False,,False,False,2,None,0
+TXN-010498,2026-04-28 22:08:18,STU-0592,Business,Exam,Card,MCB,CHL-010498,ACC-93525,4436.69,False,1,False,,False,True,3,None,0
+TXN-009063,2026-04-28 17:09:50,STU-1157,Business,Lab,MobileApp,NBP,CHL-009063,ACC-86606,5649.14,False,1,False,,True,False,2,None,0
+TXN-011735,2026-04-20 06:11:55,STU-1158,Agronomy,Tuition,MobileApp,UBL,CHL-011735,ACC-13900,35236.5,False,1,False,,False,False,2,None,0
+TXN-012151,2026-06-09 23:48:58,STU-0270,Business,Exam,WebPortal,UBL,CHL-012151,ACC-68582,7600.98,False,1,False,,False,False,2,None,0
+TXN-007904,2026-05-16 03:46:58,STU-0892,Data Science,Exam,MobileApp,UBL,CHL-007904,ACC-62654,5131.81,False,1,False,,False,False,3,None,0
+TXN-009728,2026-01-21 17:58:10,STU-0842,Data Science,Exam,Card,Allied,CHL-009728,ACC-79540,6383.55,False,1,False,,False,False,5,None,0
+TXN-006210,2026-04-15 08:07:02,STU-0663,Biotech,Lab,MobileApp,HBL,CHL-006210,ACC-82322,3778.38,False,1,False,,False,False,2,None,0
+TXN-024323,2026-01-21 10:37:22,STU-0492,Agronomy,Lab,WebPortal,Allied,CHL-024323,ACC-26007,7952.58,False,1,False,,False,False,2,None,0
+TXN-005552,2026-04-10 20:23:41,STU-0964,Data Science,Tuition,WebPortal,Meezan,CHL-005552,ACC-95616,41335.2,False,1,False,,False,True,2,None,0
+TXN-016465,2026-06-27 12:22:27,STU-0532,Agronomy,Hostel,BankChallan,MCB,CHL-016465,ACC-44490,14926.91,False,1,False,,False,False,5,None,0
+TXN-009097,2026-02-21 01:50:05,STU-0346,Agronomy,Transport,WebPortal,Meezan,CHL-009097,ACC-11120,8581.25,False,1,False,,False,False,1,None,0
+TXN-001674,2026-05-17 12:23:02,STU-0171,IT,Hostel,WebPortal,NBP,CHL-001674,ACC-99104,17427.55,False,1,False,,False,False,2,None,0
+TXN-021350,2026-03-19 01:52:34,STU-0196,Data Science,Hostel,MobileApp,Meezan,CHL-021350,ACC-34185,20661.63,False,1,False,,False,False,4,None,0
+TXN-009031,2026-03-19 14:50:55,STU-0746,Agronomy,Tuition,Card,Meezan,CHL-009031,ACC-66560,51218.47,False,1,False,,False,False,1,None,0
+TXN-017955,2026-06-04 02:30:30,STU-0310,Biotech,Tuition,Card,Meezan,CHL-017955,ACC-14563,31089.6,False,1,False,,False,False,2,None,0
+TXN-000539,2026-04-08 06:01:38,STU-0563,CS,Tuition,WebPortal,Meezan,CHL-000539,ACC-93947,45689.9,False,1,False,,False,False,1,None,0
+TXN-006312,2026-06-03 10:05:01,STU-0150,IT,Tuition,WebPortal,Allied,CHL-006312,ACC-19556,26016.55,False,1,False,,False,False,2,None,0
+TXN-013880,2026-02-22 09:43:18,STU-0521,Data Science,Exam,WebPortal,NBP,CHL-013880,ACC-59393,4958.4,False,1,False,,False,False,1,None,0
+TXN-008547,2026-02-08 02:07:23,STU-0621,Data Science,Library,WebPortal,Allied,CHL-008547,ACC-56017,1818.71,False,1,False,,False,False,4,None,0
+TXN-001962,2026-06-27 22:46:07,STU-0155,CS,Tuition,BankChallan,HBL,CHL-001962,ACC-63321,33107.91,False,1,False,,False,False,1,None,0
+TXN-020314,2026-01-27 08:43:51,STU-0521,Data Science,Exam,MobileApp,Allied,CHL-020314,ACC-89487,3335.98,False,1,False,,False,False,3,None,0
+TXN-015407,2026-04-30 10:29:04,STU-0294,Biotech,Library,MobileApp,NBP,CHL-015407,ACC-13217,1796.05,False,1,False,,False,False,2,None,0
+TXN-005601,2026-03-30 15:26:23,STU-0807,Agronomy,Tuition,Card,NBP,CHL-005601,ACC-71776,43635.12,False,1,False,,False,False,2,None,0
+TXN-019791,2026-03-01 04:54:29,STU-0525,Data Science,Exam,Card,HBL,CHL-019791,ACC-25782,4180.63,False,1,False,,False,False,4,None,0
+TXN-017997,2026-01-07 17:18:40,STU-0943,Agronomy,Hostel,BankChallan,UBL,CHL-017997,ACC-94251,15850.06,False,1,False,,False,False,1,None,0
+TXN-013655,2026-03-30 21:44:21,STU-0872,Agronomy,Lab,Card,Meezan,CHL-013655,ACC-69766,8004.95,False,1,False,,False,False,1,None,0
+TXN-003275,2026-01-13 21:00:31,STU-0773,CS,Library,Card,Meezan,CHL-003275,ACC-39955,1312.99,False,1,False,,False,False,4,None,0
+TXN-005506,2026-04-13 02:30:58,STU-0333,Biotech,Exam,MobileApp,Meezan,CHL-005506,ACC-86984,5465.21,False,1,False,,False,False,2,None,0
+TXN-015939,2026-05-09 12:55:08,STU-0992,IT,Exam,BankChallan,UBL,CHL-015939,ACC-84069,6288.02,False,1,False,,False,False,2,None,0
+TXN-015550,2026-02-06 06:43:17,STU-0022,CS,Lab,MobileApp,UBL,CHL-015550,ACC-20825,3993.97,False,1,False,,False,False,2,None,0
+TXN-000122,2026-05-01 07:30:02,STU-0057,Data Science,Transport,MobileApp,Meezan,CHL-000101,ACC-84113,7353.56,True,1,False,,False,False,6,Duplicate_Challan,1
+TXN-007907,2026-01-13 09:48:58,STU-1063,CS,Tuition,MobileApp,Allied,CHL-007907,ACC-24648,43976.48,False,1,False,,False,False,1,None,0
+TXN-016647,2026-01-03 06:20:25,STU-0438,Business,Transport,MobileApp,UBL,CHL-016647,ACC-33119,8336.56,False,1,False,,False,False,2,None,0
+TXN-000065,2026-03-15 22:52:24,STU-0651,Biotech,Tuition,Card,NBP,CHL-000065,ACC-82818,35598.97,False,4,False,,False,False,1,None,0
+TXN-021424,2026-04-02 08:56:20,STU-0286,CS,Tuition,BankChallan,Meezan,CHL-021424,ACC-87785,43799.94,False,1,False,,False,False,3,None,0
+TXN-023913,2026-03-13 18:11:36,STU-0056,Agronomy,Transport,MobileApp,UBL,CHL-023913,ACC-25688,10731.39,False,1,False,,False,False,2,None,0
+TXN-017605,2026-05-22 09:22:01,STU-0350,Agronomy,Tuition,MobileApp,Meezan,CHL-017605,ACC-90703,23264.75,False,1,False,,False,False,2,None,0
+TXN-007321,2026-06-13 12:03:11,STU-0089,Agronomy,Tuition,WebPortal,NBP,CHL-007321,ACC-80305,37348.82,False,1,False,,False,False,2,None,0
+TXN-006868,2026-01-28 04:43:19,STU-0327,IT,Exam,Card,NBP,CHL-006868,ACC-59071,6780.28,False,1,False,,False,False,4,None,0
+TXN-019899,2026-05-30 01:27:20,STU-0155,IT,Hostel,BankChallan,MCB,CHL-019899,ACC-27119,15871.0,False,1,False,,False,False,1,None,0
+TXN-008239,2026-06-21 04:30:49,STU-0009,Data Science,Hostel,WebPortal,MCB,CHL-008239,ACC-51431,21651.26,False,1,False,,False,False,4,None,0
+TXN-023224,2026-03-02 15:55:33,STU-1141,IT,Hostel,WebPortal,UBL,CHL-023224,ACC-51536,18952.71,False,1,False,,False,False,1,None,0
+TXN-009807,2026-06-28 03:22:00,STU-1118,CS,Tuition,BankChallan,HBL,CHL-009807,ACC-11816,31209.83,False,1,False,,False,False,3,None,0
+TXN-021012,2026-04-09 21:18:22,STU-0118,Data Science,Tuition,MobileApp,UBL,CHL-021012,ACC-91132,39896.09,False,1,False,,False,False,3,None,0
+TXN-000359,2026-01-17 08:48:45,STU-0144,Biotech,Library,Card,Meezan,CHL-000359,ACC-93325,2066.61,False,1,False,,False,False,4,None,0
+TXN-007112,2026-04-07 11:39:33,STU-0959,Agronomy,Hostel,MobileApp,UBL,CHL-007112,ACC-91749,14423.21,False,1,False,,False,False,2,None,0
+TXN-024188,2026-06-05 19:21:02,STU-0272,IT,Lab,BankChallan,UBL,CHL-024188,ACC-72017,3880.99,False,1,False,,False,False,2,None,0
+TXN-006321,2026-06-23 14:03:55,STU-0960,CS,Hostel,WebPortal,UBL,CHL-006321,ACC-43867,18468.99,False,1,False,,False,False,5,None,0
+TXN-019555,2026-05-17 02:59:07,STU-0632,Biotech,Transport,MobileApp,Meezan,CHL-019555,ACC-98999,12563.29,False,1,False,,False,False,1,None,0
+TXN-009307,2026-03-17 00:17:00,STU-1164,Data Science,Tuition,WebPortal,UBL,CHL-009307,ACC-61319,19163.34,False,1,False,,True,False,2,None,0
+TXN-005258,2026-06-28 19:27:19,STU-0739,Biotech,Exam,WebPortal,Meezan,CHL-005258,ACC-28581,3939.77,False,1,False,,False,False,2,None,0
+TXN-008987,2026-02-18 20:23:48,STU-0242,CS,Library,WebPortal,MCB,CHL-008987,ACC-78318,1721.42,False,1,False,,False,False,4,None,0
+TXN-023527,2026-05-01 08:00:27,STU-0517,Data Science,Tuition,MobileApp,Allied,CHL-023527,ACC-57908,27890.48,False,1,False,,False,False,2,None,0
+TXN-012859,2026-02-26 23:51:27,STU-0929,Data Science,Exam,MobileApp,MCB,CHL-012859,ACC-88479,6245.32,False,1,False,,False,False,2,None,0
+TXN-007361,2026-01-31 18:44:06,STU-0166,CS,Exam,BankChallan,HBL,CHL-007361,ACC-52155,3571.38,False,1,False,,False,False,1,None,0
+TXN-015941,2026-02-14 15:17:12,STU-0893,Data Science,Tuition,MobileApp,HBL,CHL-015941,ACC-97879,22282.18,False,1,False,,False,False,1,None,0
+TXN-009496,2026-06-15 06:50:35,STU-0873,Business,Exam,MobileApp,UBL,CHL-009496,ACC-36591,4382.52,False,1,False,,False,False,6,None,0
+TXN-017544,2026-02-02 07:56:52,STU-1076,IT,Transport,MobileApp,HBL,CHL-017544,ACC-55322,9516.6,False,1,False,,False,False,1,None,0
+TXN-021250,2026-04-20 07:22:13,STU-0610,Business,Exam,BankChallan,HBL,CHL-021250,ACC-85158,3819.57,False,1,False,,False,False,2,None,0
+TXN-022343,2026-05-24 05:23:20,STU-0832,CS,Hostel,WebPortal,Meezan,CHL-022343,ACC-11797,13165.78,False,1,False,,False,False,2,None,0
+TXN-018023,2026-01-28 13:48:20,STU-0923,Biotech,Tuition,MobileApp,NBP,CHL-018023,ACC-42307,35163.11,False,1,False,,False,False,1,None,0
+TXN-010614,2026-06-22 08:49:29,STU-0716,CS,Exam,WebPortal,Allied,CHL-010614,ACC-34615,5535.49,False,1,False,,False,False,2,None,0
+TXN-010631,2026-06-15 05:30:41,STU-0799,Agronomy,Transport,WebPortal,Meezan,CHL-010631,ACC-12623,6459.07,False,1,False,,False,False,1,None,0
+TXN-004431,2026-01-21 12:33:46,STU-1054,CS,Hostel,MobileApp,HBL,CHL-004431,ACC-20374,16573.36,False,1,False,,False,False,2,None,0
+TXN-011956,2026-04-01 03:45:10,STU-0581,Biotech,Tuition,MobileApp,Meezan,CHL-011956,ACC-97866,40597.34,False,1,False,,False,False,1,None,0
+TXN-016299,2026-04-04 13:21:10,STU-0613,CS,Tuition,Card,HBL,CHL-016299,ACC-52740,40974.19,False,1,False,,False,False,3,None,0
+TXN-001656,2026-02-11 15:07:54,STU-0356,Data Science,Lab,BankChallan,MCB,CHL-001656,ACC-66432,5247.71,False,1,False,,False,False,1,None,0
+TXN-022556,2026-04-01 07:20:34,STU-0489,CS,Tuition,Card,UBL,CHL-022556,ACC-10417,40992.15,False,1,False,,False,True,3,None,0
+TXN-005891,2026-02-28 09:25:56,STU-0400,Data Science,Transport,MobileApp,MCB,CHL-005891,ACC-42579,10568.2,False,1,False,,True,False,1,None,0
+TXN-022982,2026-03-07 09:28:53,STU-0608,Business,Tuition,MobileApp,MCB,CHL-022982,ACC-92260,28674.05,False,1,False,,False,False,2,None,0
+TXN-023347,2026-02-15 15:23:40,STU-1196,Business,Tuition,WebPortal,NBP,CHL-023347,ACC-90130,37343.63,False,1,False,,False,False,5,None,0
+TXN-003329,2026-04-21 13:28:59,STU-0934,Data Science,Tuition,WebPortal,UBL,CHL-003329,ACC-67214,56000.55,False,1,False,,False,False,3,None,0
+TXN-005139,2026-01-03 20:16:11,STU-0685,Agronomy,Lab,WebPortal,UBL,CHL-005139,ACC-95017,7575.52,False,1,False,,False,False,2,None,0
+TXN-006266,2026-02-19 08:25:31,STU-0036,Business,Transport,WebPortal,Meezan,CHL-006266,ACC-55756,7528.46,False,1,False,,False,False,2,None,0
+TXN-014627,2026-06-06 11:40:03,STU-0932,Biotech,Lab,MobileApp,HBL,CHL-014627,ACC-91424,5560.04,False,1,False,,False,False,1,None,0
+TXN-013010,2026-01-09 09:30:52,STU-1076,CS,Tuition,BankChallan,NBP,CHL-013010,ACC-46498,29588.2,False,1,False,,False,False,1,None,0
+TXN-015284,2026-02-15 16:46:30,STU-0943,Biotech,Exam,WebPortal,Meezan,CHL-015284,ACC-16688,3336.33,False,1,False,,False,True,2,None,0
+TXN-007995,2026-03-03 03:20:30,STU-0158,Data Science,Hostel,MobileApp,UBL,CHL-007995,ACC-62173,23765.81,False,1,False,,False,False,1,None,0
+TXN-012062,2026-01-04 17:08:24,STU-0204,CS,Transport,WebPortal,Meezan,CHL-012062,ACC-34767,7387.94,False,1,False,,False,False,2,None,0
+TXN-020768,2026-01-26 18:32:19,STU-0305,IT,Library,BankChallan,HBL,CHL-020768,ACC-65340,1800.16,False,1,False,,False,False,1,None,0
+TXN-001809,2026-01-17 04:06:49,STU-0238,Biotech,Tuition,BankChallan,NBP,CHL-001809,ACC-30073,29078.75,False,1,False,,False,True,1,None,0
+TXN-023870,2026-05-11 04:36:41,STU-0526,Biotech,Tuition,MobileApp,Allied,CHL-023844,ACC-74737,31774.46,True,1,False,,False,False,4,Duplicate_Challan,1
+TXN-010946,2026-01-11 06:00:13,STU-0442,CS,Lab,BankChallan,Allied,CHL-010946,ACC-69787,9741.07,False,1,False,,False,False,1,None,0
+TXN-001106,2026-02-02 13:36:11,STU-1011,Agronomy,Exam,Card,Allied,CHL-001106,ACC-96213,5359.26,False,1,False,,False,False,4,None,0
+TXN-021784,2026-02-23 20:29:29,STU-0137,CS,Hostel,WebPortal,MCB,CHL-021784,ACC-12363,15846.17,False,1,False,,False,False,1,None,0
+TXN-017986,2026-05-31 12:02:11,STU-0905,Agronomy,Exam,MobileApp,UBL,CHL-017986,ACC-57399,5215.62,False,1,False,,True,False,1,None,0
+TXN-020497,2026-05-14 23:41:02,STU-0536,IT,Tuition,MobileApp,HBL,CHL-020497,ACC-79265,51909.34,False,1,False,,False,False,1,None,0
+TXN-008065,2026-04-09 07:19:21,STU-1058,IT,Tuition,Card,Allied,CHL-008065,ACC-60675,35611.31,False,1,False,,False,False,2,None,0
+TXN-009407,2026-01-25 02:24:02,STU-1049,Data Science,Tuition,MobileApp,MCB,CHL-009407,ACC-52258,23815.39,False,1,False,,False,False,1,None,0
+TXN-021405,2026-05-18 00:58:23,STU-1007,CS,Exam,MobileApp,HBL,CHL-021405,ACC-97994,6267.22,False,1,False,,False,False,1,None,0
+TXN-006851,2026-01-16 13:04:25,STU-0763,IT,Exam,WebPortal,MCB,CHL-006851,ACC-98170,3651.66,False,1,False,,True,False,3,None,0
+TXN-008904,2026-06-11 19:44:13,STU-0866,Business,Lab,MobileApp,MCB,CHL-008904,ACC-38442,5637.94,False,1,False,,False,False,5,None,0
+TXN-022027,2026-02-09 05:06:39,STU-0523,Data Science,Lab,MobileApp,HBL,CHL-022027,ACC-42067,5106.41,False,1,False,,False,False,2,None,0
+TXN-013758,2026-03-28 17:52:09,STU-0201,Biotech,Transport,Card,Allied,CHL-013758,ACC-22680,10149.58,False,1,False,,False,False,3,None,0
+TXN-009422,2026-02-17 05:57:23,STU-0813,CS,Tuition,MobileApp,NBP,CHL-009422,ACC-55971,43434.68,False,1,False,,False,False,2,None,0
+TXN-014378,2026-05-05 12:13:26,STU-0555,Agronomy,Tuition,MobileApp,UBL,CHL-014378,ACC-69253,39602.11,False,1,False,,False,False,1,None,0
+TXN-002695,2026-01-24 00:00:22,STU-0323,CS,Tuition,WebPortal,UBL,CHL-002695,ACC-45769,25081.35,False,1,False,,False,False,2,None,0
+TXN-008250,2026-01-08 08:39:36,STU-0860,Data Science,Tuition,MobileApp,MCB,CHL-008250,ACC-93598,24603.62,False,1,False,,False,False,3,None,0
+TXN-000859,2026-05-01 10:38:31,STU-1191,Business,Tuition,WebPortal,HBL,CHL-000859,ACC-89866,38514.14,False,1,False,,False,False,1,None,0
+TXN-011831,2026-05-24 06:09:19,STU-1101,Data Science,Exam,MobileApp,Meezan,CHL-011831,ACC-23828,5430.67,False,1,False,,False,False,2,None,0
+TXN-007785,2026-04-05 04:05:08,STU-0700,CS,Tuition,WebPortal,MCB,CHL-007785,ACC-10481,41698.64,False,1,False,,False,False,1,None,0
+TXN-024423,2026-03-19 02:45:48,STU-0983,Business,Transport,MobileApp,Allied,CHL-024423,ACC-39186,5979.43,False,1,False,,False,False,1,None,0
+TXN-007221,2026-02-28 22:51:07,STU-0495,Biotech,Hostel,WebPortal,MCB,CHL-007221,ACC-86137,14157.8,False,1,False,,False,False,3,None,0
+TXN-019930,2026-02-02 08:06:06,STU-0817,Business,Tuition,BankChallan,UBL,CHL-019930,ACC-96260,26833.06,False,1,False,,False,False,4,None,0
+TXN-023533,2026-02-06 09:15:22,STU-0285,Data Science,Lab,BankChallan,MCB,CHL-023533,ACC-90168,4780.48,False,1,False,,False,False,3,None,0
+TXN-023554,2026-04-06 09:52:51,STU-0599,Data Science,Library,BankChallan,Allied,CHL-023554,ACC-47158,1255.26,False,1,False,,False,True,3,None,0
+TXN-014713,2026-04-14 01:31:21,STU-0609,Business,Tuition,BankChallan,Meezan,CHL-014713,ACC-95542,31989.87,False,1,False,,False,False,2,None,0
+TXN-013284,2026-04-24 01:57:28,STU-0717,CS,Exam,Card,Meezan,CHL-013284,ACC-57411,3436.91,False,1,False,,False,False,2,None,0
+TXN-019893,2026-06-24 15:22:19,STU-0424,Biotech,Library,Card,Meezan,CHL-019893,ACC-92462,1609.96,False,1,False,,False,False,6,None,0
+TXN-023222,2026-01-27 01:40:43,STU-0808,Data Science,Transport,Card,Meezan,CHL-023222,ACC-75118,8115.52,False,1,False,,False,False,3,None,0
+TXN-020038,2026-02-26 03:04:16,STU-0924,IT,Transport,MobileApp,Allied,CHL-020038,ACC-19499,9116.92,False,1,True,20.5,False,False,2,None,0
+TXN-001731,2026-05-21 03:53:09,STU-0033,Biotech,Hostel,BankChallan,UBL,CHL-001731,ACC-28289,14356.64,False,1,False,,False,False,1,None,0
+TXN-000693,2026-06-17 15:31:28,STU-1167,CS,Library,BankChallan,Meezan,CHL-000693,ACC-73475,2006.18,False,1,False,,True,False,1,None,0
+TXN-015899,2026-01-07 03:11:57,STU-0190,Business,Tuition,Card,UBL,CHL-015899,ACC-17657,31907.6,False,1,False,,False,False,3,None,0
+TXN-001923,2026-05-29 13:58:48,STU-0251,Biotech,Exam,WebPortal,UBL,CHL-001923,ACC-25948,5390.91,False,1,False,,False,False,2,None,0
+TXN-021836,2026-05-10 02:19:39,STU-0857,IT,Exam,WebPortal,MCB,CHL-021836,ACC-33274,2256.73,False,1,False,,False,False,1,None,0
+TXN-023236,2026-03-31 04:50:23,STU-1160,IT,Tuition,WebPortal,Meezan,CHL-023236,ACC-58566,39286.02,False,1,False,,False,False,5,None,0
+TXN-013855,2026-02-13 11:11:07,STU-0712,CS,Exam,WebPortal,NBP,CHL-013855,ACC-17855,5039.65,False,1,False,,False,False,1,None,0
+TXN-002553,2026-06-26 17:42:40,STU-1183,CS,Exam,BankChallan,HBL,CHL-002553,ACC-66993,6062.52,False,1,False,,False,True,1,None,0
+TXN-013056,2026-02-19 07:58:19,STU-0409,Agronomy,Exam,Card,UBL,CHL-013056,ACC-47090,6847.24,False,1,False,,False,False,3,None,0
+TXN-014667,2026-06-24 07:19:17,STU-0604,Business,Tuition,WebPortal,HBL,CHL-014667,ACC-18778,37095.24,False,1,False,,False,False,2,None,0
+TXN-024201,2026-06-26 23:54:26,STU-0322,IT,Library,BankChallan,UBL,CHL-024201,ACC-25267,1435.2,False,1,False,,False,False,1,None,0
+TXN-018783,2026-02-06 11:41:26,STU-0258,Business,Transport,WebPortal,UBL,CHL-018783,ACC-66864,10867.55,False,1,False,,False,False,2,None,0
+TXN-009869,2026-05-21 12:14:11,STU-1052,IT,Tuition,WebPortal,Allied,CHL-009869,ACC-56072,46447.59,False,1,False,,False,False,2,None,0
+TXN-013398,2026-04-23 03:23:02,STU-0903,Business,Tuition,WebPortal,MCB,CHL-013398,ACC-64735,36780.56,False,1,False,,False,False,1,None,0
+TXN-015757,2026-01-19 12:38:54,STU-1024,Data Science,Tuition,MobileApp,MCB,CHL-015757,ACC-54543,22991.86,False,1,False,,False,False,2,None,0
+TXN-020335,2026-06-22 11:09:53,STU-0177,Biotech,Hostel,MobileApp,Allied,CHL-020335,ACC-93611,18442.05,False,1,False,,False,False,3,None,0
+TXN-010818,2026-01-20 17:33:11,STU-0092,Biotech,Tuition,Card,MCB,CHL-010818,ACC-70981,18330.46,False,1,False,,False,True,1,None,0
+TXN-014867,2026-03-27 15:26:20,STU-0424,CS,Exam,MobileApp,Allied,CHL-014867,ACC-42773,2754.42,False,1,False,,False,False,1,None,0
+TXN-005638,2026-05-16 13:10:31,STU-1170,Business,Tuition,BankChallan,MCB,CHL-005638,ACC-17234,44394.33,False,1,False,,False,False,1,None,0
+TXN-010661,2026-02-14 09:59:11,STU-0997,Biotech,Hostel,WebPortal,HBL,CHL-010661,ACC-31584,14545.46,False,1,False,,False,False,2,None,0
+TXN-020908,2026-03-13 06:57:30,STU-0429,Business,Tuition,BankChallan,Meezan,CHL-020908,ACC-93892,36253.99,False,1,False,,False,False,2,None,0
+TXN-018728,2026-05-27 23:41:57,STU-0398,Biotech,Hostel,BankChallan,Meezan,CHL-018728,ACC-28846,15728.17,False,1,False,,True,False,3,None,0
+TXN-014922,2026-06-21 12:01:39,STU-0890,Business,Tuition,MobileApp,Meezan,CHL-014922,ACC-46481,22072.84,False,1,False,,False,False,3,None,0
+TXN-008531,2026-03-18 02:59:51,STU-1198,Biotech,Lab,WebPortal,MCB,CHL-008531,ACC-21694,5582.12,False,1,False,,False,False,1,None,0
+TXN-024941,2026-05-05 00:23:29,STU-1095,IT,Tuition,BankChallan,HBL,CHL-024941,ACC-50389,36775.02,False,1,False,,False,False,2,None,0
+TXN-008378,2026-02-12 11:22:56,STU-0892,IT,Tuition,BankChallan,NBP,CHL-008378,ACC-58151,31065.12,False,1,False,,False,False,1,None,0
+TXN-020014,2026-05-11 12:29:37,STU-0003,Biotech,Exam,WebPortal,Meezan,CHL-020014,ACC-15010,4503.97,False,1,False,,False,False,2,None,0
+TXN-005166,2026-03-05 12:06:13,STU-0143,IT,Tuition,WebPortal,UBL,CHL-005166,ACC-19119,39856.76,False,1,False,,False,False,1,None,0
+TXN-022276,2026-05-10 02:01:05,STU-1171,Business,Lab,Card,NBP,CHL-022276,ACC-97290,6072.89,False,1,False,,True,False,1,None,0
+TXN-011539,2026-06-01 12:45:49,STU-0286,IT,Tuition,MobileApp,NBP,CHL-011539,ACC-47713,41858.47,False,1,False,,False,True,1,None,0
+TXN-002146,2026-02-01 18:18:50,STU-1193,Business,Tuition,Card,HBL,CHL-002146,ACC-16730,40893.86,False,1,False,,False,False,1,None,0
+TXN-020115,2026-01-17 21:39:36,STU-0515,CS,Tuition,MobileApp,UBL,CHL-020115,ACC-92033,20497.15,False,1,False,,False,False,2,None,0
+TXN-005479,2026-01-17 18:13:56,STU-1071,Biotech,Tuition,MobileApp,Allied,CHL-005479,ACC-25065,36438.06,False,1,False,,False,False,2,None,0
+TXN-020246,2026-01-02 23:35:31,STU-0259,Business,Tuition,MobileApp,Meezan,CHL-020246,ACC-76101,34659.92,False,1,False,,False,False,3,None,0
+TXN-013764,2026-05-12 11:24:40,STU-0824,IT,Hostel,MobileApp,Meezan,CHL-013764,ACC-62477,18415.25,False,1,False,,False,False,1,None,0
+TXN-004789,2026-06-28 10:10:36,STU-0723,Biotech,Tuition,WebPortal,Meezan,CHL-004789,ACC-49612,48043.24,False,1,False,,False,False,2,None,0
+TXN-012325,2026-06-02 19:40:18,STU-1045,IT,Tuition,Card,Meezan,CHL-012325,ACC-67595,44787.36,False,1,False,,False,False,1,None,0
+TXN-016792,2026-05-24 05:39:38,STU-0605,IT,Lab,BankChallan,MCB,CHL-016792,ACC-30867,5447.95,False,1,False,,False,False,2,None,0
+TXN-020518,2026-01-12 23:13:42,STU-0507,Biotech,Tuition,MobileApp,UBL,CHL-020518,ACC-27397,45915.88,False,1,False,,False,False,5,None,0
+TXN-000209,2026-02-17 10:25:38,STU-1018,Data Science,Tuition,MobileApp,Meezan,CHL-000209,ACC-20379,28402.16,False,1,False,,False,False,3,None,0
+TXN-000257,2026-05-02 23:40:36,STU-0528,Agronomy,Tuition,BankChallan,Allied,CHL-000257,ACC-79308,25512.57,False,1,False,,False,False,1,None,0
+TXN-021570,2026-02-01 13:46:55,STU-0961,Agronomy,Library,Card,Allied,CHL-021570,ACC-65414,1209.2,False,1,False,,False,False,1,None,0
+TXN-024156,2026-02-28 05:54:56,STU-0594,Biotech,Tuition,WebPortal,UBL,CHL-024156,ACC-21385,33459.51,False,1,False,,False,False,3,None,0
+TXN-023819,2026-03-05 04:28:56,STU-0951,Biotech,Exam,MobileApp,Meezan,CHL-023819,ACC-72315,6236.36,False,1,False,,False,False,1,None,0
+TXN-007571,2026-06-22 20:10:34,STU-0409,Business,Tuition,WebPortal,HBL,CHL-007571,ACC-45273,40828.59,False,1,False,,False,False,1,None,0
+TXN-009591,2026-03-22 09:09:27,STU-0318,Data Science,Hostel,WebPortal,HBL,CHL-009591,ACC-50965,13943.75,False,1,False,,True,False,1,None,0
+TXN-014884,2026-04-28 16:47:43,STU-0863,Agronomy,Tuition,MobileApp,HBL,CHL-014884,ACC-63798,44703.35,False,1,False,,False,False,2,None,0
+TXN-018369,2026-03-11 04:34:04,STU-0565,Business,Hostel,MobileApp,MCB,CHL-018369,ACC-99763,20179.28,False,1,False,,False,False,6,None,0
+TXN-022071,2026-03-27 21:35:31,STU-1150,Business,Transport,Card,MCB,CHL-022071,ACC-91591,10061.4,False,1,False,,False,False,2,None,0
+TXN-011183,2026-06-14 07:10:27,STU-0276,Data Science,Exam,WebPortal,Meezan,CHL-011183,ACC-15530,6536.6,False,1,False,,False,False,2,None,0
+TXN-023420,2026-06-01 16:24:08,STU-0481,Business,Hostel,MobileApp,UBL,CHL-023420,ACC-82708,15363.07,False,1,False,,False,False,2,None,0
+TXN-006505,2026-03-30 00:22:27,STU-0077,IT,Hostel,MobileApp,HBL,CHL-006505,ACC-67299,16351.62,False,1,False,,True,False,2,None,0
+TXN-021394,2026-03-15 09:14:20,STU-0085,CS,Exam,Card,MCB,CHL-021394,ACC-14758,3531.61,False,1,False,,False,False,1,None,0
+TXN-011546,2026-01-07 18:14:28,STU-0949,IT,Tuition,MobileApp,MCB,CHL-011546,ACC-18061,37052.65,False,1,False,,False,False,3,None,0
+TXN-012618,2026-06-02 06:29:58,STU-0786,Business,Transport,MobileApp,MCB,CHL-012618,ACC-27312,9089.96,False,1,False,,False,False,2,None,0
+TXN-017762,2026-03-31 22:42:43,STU-0248,Biotech,Exam,MobileApp,MCB,CHL-017762,ACC-84830,2942.48,False,1,False,,False,False,4,None,0
+TXN-012211,2026-01-08 18:31:03,STU-0702,Business,Tuition,MobileApp,UBL,CHL-012211,ACC-41630,35456.02,False,1,False,,False,False,1,None,0
+TXN-021980,2026-06-02 11:15:46,STU-0242,Business,Lab,BankChallan,HBL,CHL-021980,ACC-82500,5474.83,False,1,False,,False,False,1,None,0
+TXN-008514,2026-04-01 09:14:34,STU-0174,Data Science,Tuition,WebPortal,Allied,CHL-008514,ACC-65919,19211.88,False,1,False,,False,False,3,None,0
+TXN-020227,2026-01-24 13:04:30,STU-0014,Business,Tuition,Card,HBL,CHL-020227,ACC-46771,24673.67,False,1,False,,False,False,3,None,0
+TXN-003440,2026-01-05 09:37:39,STU-0732,Agronomy,Hostel,BankChallan,Meezan,CHL-003440,ACC-65879,24108.63,False,1,False,,False,False,3,None,0
+TXN-019850,2026-05-23 22:56:26,STU-0013,Data Science,Lab,WebPortal,HBL,CHL-019850,ACC-48726,6014.27,False,1,False,,False,False,2,None,0
+TXN-012434,2026-03-20 13:04:14,STU-0472,IT,Tuition,BankChallan,Allied,CHL-012434,ACC-77034,27341.3,False,1,False,,False,False,1,None,0
+TXN-004302,2026-05-01 09:05:24,STU-1050,Business,Lab,MobileApp,Meezan,CHL-004302,ACC-35709,7356.48,False,1,False,,False,False,2,None,0
+TXN-008805,2026-02-19 03:56:07,STU-1073,Agronomy,Transport,WebPortal,HBL,CHL-008805,ACC-95785,6695.54,False,1,False,,False,False,3,None,0
+TXN-008600,2026-02-15 01:24:28,STU-1074,IT,Tuition,MobileApp,MCB,CHL-008600,ACC-41142,40663.96,False,1,False,,False,False,2,None,0
+TXN-023173,2026-02-12 13:43:39,STU-1052,IT,Tuition,Card,Meezan,CHL-023173,ACC-67314,37424.22,False,1,False,,False,False,3,None,0
+TXN-015109,2026-04-22 08:15:27,STU-1182,Agronomy,Lab,MobileApp,Allied,CHL-015109,ACC-93010,5742.08,False,1,False,,False,False,2,None,0
+TXN-011529,2026-05-31 13:29:50,STU-0816,IT,Exam,BankChallan,NBP,CHL-011529,ACC-80866,3966.69,False,1,False,,False,False,2,None,0
+TXN-013377,2026-05-20 04:24:19,STU-1002,CS,Exam,BankChallan,Meezan,CHL-013377,ACC-39153,4019.66,False,1,False,,False,False,1,None,0
+TXN-007728,2026-04-10 20:39:33,STU-0022,Agronomy,Tuition,Card,NBP,CHL-007728,ACC-12817,44442.07,False,1,False,,False,False,3,None,0
+TXN-017802,2026-06-20 13:49:12,STU-1011,CS,Tuition,MobileApp,MCB,CHL-017802,ACC-85722,30198.24,False,1,False,,False,False,2,None,0
+TXN-003044,2026-06-08 21:48:23,STU-1100,Biotech,Exam,MobileApp,Allied,CHL-003044,ACC-43466,3854.81,False,1,False,,False,False,3,None,0
+TXN-002209,2026-01-25 21:34:53,STU-0359,IT,Exam,Card,Meezan,CHL-002209,ACC-44354,6982.25,False,1,False,,False,False,1,None,0
+TXN-006856,2026-03-19 00:43:36,STU-1042,Biotech,Lab,MobileApp,UBL,CHL-006856,ACC-93977,6488.36,False,1,False,,False,False,1,None,0
+TXN-009417,2026-03-04 08:28:37,STU-1137,Agronomy,Tuition,WebPortal,Meezan,CHL-009417,ACC-91875,28377.21,False,1,False,,False,False,2,None,0
+TXN-017393,2026-03-18 09:45:10,STU-0002,Biotech,Lab,Card,UBL,CHL-017393,ACC-80483,5365.62,False,1,False,,False,False,1,None,0
+TXN-000290,2026-03-27 05:28:27,STU-0243,Biotech,Transport,WebPortal,Meezan,CHL-000290,ACC-54794,10535.32,False,1,False,,False,False,2,None,0
+TXN-020289,2026-03-16 18:34:26,STU-0191,Business,Tuition,Card,Meezan,CHL-020289,ACC-52298,34753.78,False,1,False,,False,False,1,None,0
+TXN-011070,2026-02-09 09:21:52,STU-1127,Business,Lab,MobileApp,HBL,CHL-011070,ACC-30859,3732.66,False,1,False,,True,False,3,None,0
+TXN-024001,2026-03-16 11:22:04,STU-1095,CS,Lab,MobileApp,NBP,CHL-024001,ACC-56644,11459.24,False,1,False,,False,False,4,None,0
+TXN-023896,2026-01-15 21:50:04,STU-0811,CS,Tuition,BankChallan,Meezan,CHL-023896,ACC-15865,39356.76,False,1,False,,False,False,3,None,0
+TXN-021989,2026-01-30 05:30:17,STU-0823,Data Science,Tuition,BankChallan,Allied,CHL-021960,ACC-65949,28870.12,True,1,False,,True,False,4,Duplicate_Challan,1
+TXN-017314,2026-02-19 01:26:13,STU-0857,Biotech,Hostel,Card,Meezan,CHL-017314,ACC-54956,16100.07,False,1,False,,False,False,1,None,0
+TXN-011605,2026-03-03 01:02:55,STU-0327,Business,Hostel,MobileApp,MCB,CHL-011605,ACC-97998,20356.84,False,1,False,,False,False,2,None,0
+TXN-001571,2026-01-15 07:12:18,STU-0921,Biotech,Hostel,MobileApp,Allied,CHL-001571,ACC-41600,19954.15,False,1,False,,False,False,1,None,0
+TXN-017108,2026-05-13 15:56:04,STU-0064,Biotech,Tuition,WebPortal,UBL,CHL-017108,ACC-11064,29690.96,False,1,False,,False,False,1,None,0
+TXN-003796,2026-01-02 19:38:41,STU-0420,Agronomy,Hostel,WebPortal,UBL,CHL-003796,ACC-20409,19197.21,False,1,False,,False,False,1,None,0
+TXN-003770,2026-04-05 22:59:22,STU-0792,IT,Tuition,Card,NBP,CHL-003770,ACC-32051,35954.97,False,1,False,,True,False,1,None,0
+TXN-005762,2026-02-26 15:13:22,STU-0005,Business,Exam,BankChallan,UBL,CHL-005762,ACC-63588,5560.98,False,1,False,,True,False,3,None,0
+TXN-022820,2026-06-20 11:38:57,STU-0807,Data Science,Tuition,MobileApp,HBL,CHL-022820,ACC-83569,35747.88,False,1,False,,False,False,3,None,0
+TXN-007433,2026-05-25 07:47:01,STU-0623,CS,Exam,MobileApp,MCB,CHL-007433,ACC-71113,4721.36,False,1,False,,False,False,2,None,0
+TXN-016357,2026-06-10 05:49:39,STU-0936,Agronomy,Transport,MobileApp,Allied,CHL-016357,ACC-56674,7971.75,False,1,False,,False,False,2,None,0
+TXN-023717,2026-06-11 18:29:45,STU-0012,CS,Tuition,WebPortal,UBL,CHL-023717,ACC-79795,42307.4,False,1,False,,False,False,4,None,0
+TXN-005660,2026-06-04 21:15:27,STU-1144,Data Science,Tuition,MobileApp,UBL,CHL-005660,ACC-72725,41636.28,False,1,False,,False,False,3,None,0
+TXN-023368,2026-04-18 06:55:56,STU-1148,Biotech,Tuition,BankChallan,Meezan,CHL-023368,ACC-60043,38547.26,False,1,False,,False,False,3,None,0
+TXN-007326,2026-03-12 13:09:19,STU-0630,Business,Tuition,WebPortal,Allied,CHL-007326,ACC-75831,27233.31,False,1,False,,False,False,2,None,0
+TXN-022436,2026-01-14 19:15:25,STU-0266,CS,Library,MobileApp,MCB,CHL-022436,ACC-48701,1358.32,False,1,False,,False,False,1,None,0
+TXN-001875,2026-03-15 12:37:25,STU-0478,IT,Library,MobileApp,UBL,CHL-001875,ACC-86764,1168.3,False,1,False,,False,False,1,None,0
+TXN-019191,2026-04-09 21:30:20,STU-1008,IT,Lab,MobileApp,MCB,CHL-019191,ACC-34531,8437.59,False,1,False,,False,False,1,None,0
+TXN-024723,2026-06-16 11:20:43,STU-0391,Business,Hostel,WebPortal,MCB,CHL-024723,ACC-71224,17890.69,False,1,False,,False,False,1,None,0
+TXN-004501,2026-05-19 22:26:15,STU-0963,Business,Transport,WebPortal,Meezan,CHL-004501,ACC-26446,3470.94,False,1,False,,False,False,4,None,0
+TXN-001319,2026-03-22 19:33:30,STU-0343,Biotech,Tuition,BankChallan,HBL,CHL-001319,ACC-67507,18357.37,False,1,False,,False,False,3,None,0
+TXN-023925,2026-06-12 04:36:11,STU-1096,Data Science,Tuition,MobileApp,Meezan,CHL-023925,ACC-59969,44510.08,False,1,False,,False,False,2,None,0
+TXN-010854,2026-01-27 09:49:45,STU-0105,CS,Tuition,WebPortal,UBL,CHL-010854,ACC-22196,43912.34,False,1,False,,False,False,2,None,0
+TXN-006010,2026-04-29 06:23:33,STU-1179,Business,Tuition,WebPortal,MCB,CHL-006010,ACC-15104,31260.28,False,1,False,,False,False,1,None,0
+TXN-003436,2026-04-29 12:38:12,STU-0280,IT,Tuition,WebPortal,NBP,CHL-003436,ACC-72200,36764.34,False,1,False,,False,False,3,None,0
+TXN-022473,2026-06-03 22:10:13,STU-1016,Business,Tuition,MobileApp,MCB,CHL-022473,ACC-61671,32241.41,False,1,False,,False,False,2,None,0
+TXN-009195,2026-03-01 15:55:26,STU-1033,CS,Hostel,MobileApp,UBL,CHL-009195,ACC-77508,15929.88,False,1,False,,False,False,1,None,0
+TXN-012780,2026-02-27 09:29:19,STU-0452,Biotech,Lab,WebPortal,NBP,CHL-012780,ACC-62818,8330.16,False,1,False,,False,False,2,None,0
+TXN-008873,2026-02-12 12:46:23,STU-0709,IT,Tuition,WebPortal,Meezan,CHL-008873,ACC-51692,41932.4,False,1,False,,False,False,1,None,0
+TXN-004716,2026-03-14 04:28:21,STU-1198,CS,Tuition,WebPortal,Meezan,CHL-004716,ACC-90348,31071.41,False,1,False,,True,False,1,None,0
+TXN-011909,2026-01-16 06:59:26,STU-0625,Business,Library,WebPortal,NBP,CHL-011909,ACC-35486,1535.62,False,1,False,,False,False,3,None,0
+TXN-005654,2026-05-30 12:15:57,STU-0502,IT,Tuition,Card,NBP,CHL-005654,ACC-17506,35372.65,False,1,False,,False,False,2,None,0
+TXN-006482,2026-05-09 09:11:37,STU-0443,Agronomy,Tuition,WebPortal,Meezan,CHL-006482,ACC-12728,35104.5,False,1,False,,False,False,1,None,0
+TXN-016779,2026-01-13 22:37:19,STU-0591,CS,Tuition,BankChallan,NBP,CHL-016779,ACC-10613,30314.76,False,1,False,,False,False,1,None,0
+TXN-003857,2026-03-21 01:15:04,STU-1054,CS,Exam,BankChallan,Meezan,CHL-003857,ACC-45033,3431.86,False,1,False,,False,False,5,None,0
+TXN-010660,2026-02-20 21:51:15,STU-1175,Data Science,Tuition,MobileApp,UBL,CHL-010627,ACC-77475,27811.56,True,1,False,,False,False,6,Duplicate_Challan,1
+TXN-010487,2026-04-28 13:14:04,STU-0650,Data Science,Tuition,WebPortal,NBP,CHL-010487,ACC-50181,36201.17,False,1,False,,False,False,3,None,0
+TXN-014384,2026-02-25 04:36:19,STU-1016,Agronomy,Transport,WebPortal,Allied,CHL-014384,ACC-15376,10400.72,False,1,False,,False,False,2,None,0
+TXN-018083,2026-01-01 17:38:11,STU-1136,CS,Lab,MobileApp,Allied,CHL-018083,ACC-50516,6852.84,False,1,False,,False,False,3,None,0
+TXN-016589,2026-06-18 19:48:26,STU-0382,IT,Library,MobileApp,UBL,CHL-016589,ACC-45601,1987.31,False,1,False,,False,False,1,None,0
+TXN-003898,2026-04-04 07:16:06,STU-0483,Business,Tuition,WebPortal,Meezan,CHL-003898,ACC-85719,31321.77,False,1,False,,False,False,2,None,0
+TXN-008534,2026-04-10 23:06:39,STU-0473,Agronomy,Transport,BankChallan,NBP,CHL-008534,ACC-32458,8162.29,False,1,False,,False,False,1,None,0
+TXN-007734,2026-01-30 18:34:14,STU-0995,Business,Tuition,WebPortal,NBP,CHL-007734,ACC-14577,37560.12,False,1,False,,False,False,1,None,0
+TXN-011481,2026-02-25 06:12:02,STU-0942,Data Science,Lab,Card,NBP,CHL-011481,ACC-41327,4600.16,False,1,False,,False,False,3,None,0
+TXN-010881,2026-05-28 08:47:30,STU-0995,Biotech,Hostel,WebPortal,MCB,CHL-010881,ACC-38126,18600.88,False,1,False,,False,False,2,None,0
+TXN-003179,2026-02-10 05:46:29,STU-0038,Data Science,Exam,WebPortal,UBL,CHL-003179,ACC-90268,4462.86,False,1,False,,False,False,2,None,0
+TXN-017957,2026-02-28 10:12:26,STU-0306,Biotech,Transport,MobileApp,NBP,CHL-017957,ACC-28538,5942.01,False,1,False,,False,True,3,None,0
+TXN-001929,2026-02-02 20:24:42,STU-0295,Biotech,Tuition,WebPortal,Allied,CHL-001929,ACC-12133,34244.04,False,1,False,,False,False,3,None,0
+TXN-003019,2026-03-04 22:36:03,STU-0956,Biotech,Transport,MobileApp,NBP,CHL-003019,ACC-62269,8504.38,False,1,False,,False,False,4,None,0
+TXN-018729,2026-06-18 04:32:08,STU-0599,Business,Lab,MobileApp,UBL,CHL-018729,ACC-10604,3188.36,False,1,False,,False,False,1,None,0
+TXN-001407,2026-03-04 11:06:25,STU-0644,IT,Lab,BankChallan,Allied,CHL-001407,ACC-19148,7267.78,False,1,False,,False,False,2,None,0
+TXN-020496,2026-06-26 18:56:17,STU-1075,Data Science,Transport,MobileApp,NBP,CHL-020496,ACC-84343,5463.02,False,1,False,,False,False,2,None,0
+TXN-007144,2026-06-10 00:36:37,STU-0999,Biotech,Tuition,MobileApp,UBL,CHL-007144,ACC-97007,35034.74,False,1,False,,False,False,2,None,0
+TXN-018735,2026-06-26 03:45:55,STU-0423,IT,Tuition,Card,HBL,CHL-018735,ACC-59984,34642.59,False,1,False,,False,False,2,None,0
+TXN-011024,2026-03-06 05:46:00,STU-0466,Agronomy,Tuition,WebPortal,MCB,CHL-011024,ACC-64200,27435.72,False,1,False,,False,False,4,None,0
+TXN-022879,2026-03-16 03:04:56,STU-0674,Data Science,Hostel,MobileApp,UBL,CHL-022879,ACC-46852,19947.53,False,1,False,,False,False,2,None,0
+TXN-003115,2026-04-24 02:51:24,STU-0905,IT,Hostel,MobileApp,HBL,CHL-003115,ACC-40908,24524.37,False,1,False,,False,False,2,None,0
+TXN-014692,2026-01-24 09:57:32,STU-0102,Data Science,Exam,MobileApp,Meezan,CHL-014692,ACC-33719,4643.12,False,1,False,,False,False,3,None,0
+TXN-005132,2026-05-11 16:30:10,STU-1067,CS,Library,WebPortal,MCB,CHL-005132,ACC-99744,1252.12,False,1,False,,False,False,1,None,0
+TXN-015666,2026-02-16 22:22:46,STU-1168,Business,Tuition,Card,NBP,CHL-015666,ACC-55738,27731.31,False,1,False,,False,False,2,None,0
+TXN-002359,2026-04-27 18:17:06,STU-0391,IT,Tuition,WebPortal,HBL,CHL-002359,ACC-83264,26014.21,False,1,False,,False,False,2,None,0
+TXN-021471,2026-04-24 09:34:02,STU-1130,Agronomy,Lab,MobileApp,MCB,CHL-021471,ACC-53076,7181.14,False,1,False,,False,False,2,None,0
+TXN-021768,2026-03-09 22:18:57,STU-1139,Agronomy,Tuition,Card,MCB,CHL-021768,ACC-10374,24592.25,False,1,False,,False,False,2,None,0
+TXN-014854,2026-05-30 20:25:55,STU-0090,Data Science,Tuition,WebPortal,HBL,CHL-014854,ACC-40097,30323.22,False,1,False,,True,False,2,None,0
+TXN-018166,2026-02-17 22:24:59,STU-0436,Biotech,Tuition,MobileApp,NBP,CHL-018166,ACC-16907,27855.9,False,1,False,,False,False,2,None,0
+TXN-011497,2026-05-17 09:59:12,STU-0247,Data Science,Transport,MobileApp,HBL,CHL-011497,ACC-98612,9446.24,False,1,False,,False,True,1,None,0
+TXN-006028,2026-06-07 17:36:46,STU-0675,Business,Lab,WebPortal,NBP,CHL-006028,ACC-87553,5748.79,False,1,False,,False,False,1,None,0
+TXN-018409,2026-02-15 17:38:31,STU-0975,Data Science,Exam,MobileApp,NBP,CHL-018409,ACC-61850,5029.56,False,1,False,,False,False,2,None,0
+TXN-000482,2026-05-30 07:07:53,STU-0835,Agronomy,Hostel,MobileApp,Meezan,CHL-000482,ACC-24277,14015.65,False,1,False,,False,False,2,None,0
+TXN-020106,2026-01-03 11:43:56,STU-1011,Data Science,Lab,WebPortal,UBL,CHL-020106,ACC-67898,5869.6,False,1,False,,False,False,3,None,0
+TXN-010046,2026-02-28 17:23:19,STU-0319,Business,Tuition,MobileApp,MCB,CHL-010046,ACC-90269,27546.46,False,1,False,,False,False,2,None,0
+TXN-003344,2026-05-17 19:03:24,STU-0872,IT,Exam,MobileApp,UBL,CHL-003344,ACC-88687,4646.29,False,1,False,,False,False,1,None,0
+TXN-006697,2026-03-12 16:30:26,STU-0508,Business,Exam,MobileApp,HBL,CHL-006697,ACC-21038,6772.64,False,1,False,,False,False,1,None,0
+TXN-017033,2026-03-27 13:42:07,STU-1200,IT,Exam,WebPortal,Allied,CHL-017033,ACC-57955,3386.01,False,1,False,,False,False,2,None,0
+TXN-016511,2026-01-02 17:56:47,STU-0129,Biotech,Tuition,BankChallan,NBP,CHL-016511,ACC-99903,17318.18,False,17,False,,True,True,4,Shared_Payer_Account,1
+TXN-010842,2026-01-06 01:39:51,STU-0271,IT,Lab,MobileApp,HBL,CHL-010842,ACC-75260,6368.95,False,1,False,,False,False,2,None,0
+TXN-007979,2026-06-26 07:57:56,STU-0132,CS,Tuition,MobileApp,Meezan,CHL-007979,ACC-77896,32677.06,False,1,False,,False,False,4,None,0
+TXN-016448,2026-01-30 07:30:00,STU-0166,IT,Tuition,Card,Meezan,CHL-016448,ACC-86753,32770.7,False,1,False,,False,False,3,None,0
+TXN-012678,2026-06-13 00:09:36,STU-0081,IT,Tuition,BankChallan,Allied,CHL-012678,ACC-38460,34963.36,False,1,False,,True,False,3,None,0
+TXN-013295,2026-05-14 14:16:13,STU-0158,Agronomy,Lab,MobileApp,UBL,CHL-013295,ACC-43898,1339.84,False,1,False,,False,False,1,None,0
+TXN-005670,2026-06-21 14:03:19,STU-0070,Biotech,Tuition,WebPortal,MCB,CHL-005670,ACC-69132,27210.9,False,1,False,,False,False,4,None,0
+TXN-003252,2026-03-08 21:03:59,STU-0136,IT,Exam,MobileApp,UBL,CHL-003252,ACC-97205,3593.47,False,1,False,,False,False,2,None,0
+TXN-018727,2026-03-15 09:21:28,STU-0366,Business,Library,WebPortal,HBL,CHL-018727,ACC-12070,1669.9,False,1,False,,False,False,3,None,0
+TXN-014285,2026-05-11 07:33:37,STU-0378,IT,Hostel,MobileApp,MCB,CHL-014285,ACC-71863,17666.91,False,1,False,,False,False,5,None,0
+TXN-015797,2026-05-24 08:46:59,STU-0286,Data Science,Tuition,WebPortal,UBL,CHL-015797,ACC-18581,29804.01,False,1,False,,False,False,1,None,0
+TXN-001435,2026-02-27 12:01:19,STU-0787,Business,Transport,WebPortal,Meezan,CHL-001435,ACC-68734,8546.25,False,3,False,,False,False,3,None,0
+TXN-005945,2026-06-17 12:10:02,STU-0961,Business,Tuition,WebPortal,MCB,CHL-005945,ACC-64730,41615.52,False,1,False,,True,False,2,None,0
+TXN-018154,2026-03-26 00:11:33,STU-0160,IT,Library,MobileApp,MCB,CHL-018154,ACC-44056,1711.54,False,1,False,,False,False,1,None,0
+TXN-016821,2026-02-23 22:41:35,STU-0422,Agronomy,Exam,WebPortal,Meezan,CHL-016821,ACC-95540,5242.42,False,1,False,,False,False,1,None,0
+TXN-004794,2026-04-01 17:03:52,STU-0280,Data Science,Exam,Card,MCB,CHL-004794,ACC-25191,3521.27,False,1,False,,False,False,3,None,0
+TXN-019305,2026-01-15 00:49:33,STU-0283,Biotech,Tuition,Card,HBL,CHL-019305,ACC-67376,31992.3,False,1,False,,False,False,3,None,0
+TXN-011273,2026-02-02 14:46:34,STU-0596,CS,Exam,Card,MCB,CHL-011273,ACC-28595,4303.08,False,1,False,,False,False,4,None,0
+TXN-021974,2026-05-09 17:06:11,STU-0745,Agronomy,Exam,WebPortal,UBL,CHL-021974,ACC-51804,5776.7,False,1,False,,False,False,1,None,0
+TXN-017131,2026-02-05 10:38:38,STU-1069,Biotech,Tuition,BankChallan,HBL,CHL-017131,ACC-87774,44970.45,False,1,False,,False,True,2,None,0
+TXN-005912,2026-04-05 09:25:47,STU-0228,IT,Tuition,BankChallan,NBP,CHL-005912,ACC-73991,41704.34,False,1,False,,True,False,4,None,0
+TXN-022990,2026-03-12 21:33:45,STU-0223,Agronomy,Lab,MobileApp,Meezan,CHL-022990,ACC-91657,6631.44,False,1,False,,False,False,3,None,0
+TXN-007178,2026-03-22 04:26:32,STU-0584,CS,Tuition,Card,HBL,CHL-007165,ACC-13646,41066.68,True,1,False,,True,False,3,Duplicate_Challan,1
+TXN-001739,2026-01-01 14:01:18,STU-1123,Data Science,Exam,WebPortal,HBL,CHL-001739,ACC-95693,5183.63,False,1,False,,False,False,2,None,0
+TXN-000397,2026-01-09 01:28:13,STU-0805,Agronomy,Hostel,MobileApp,UBL,CHL-000397,ACC-19866,19500.2,False,1,False,,False,False,1,None,0
+TXN-019278,2026-06-11 01:25:16,STU-0333,Data Science,Transport,MobileApp,Meezan,CHL-019278,ACC-55581,10532.26,False,1,False,,False,False,2,None,0
+TXN-016060,2026-02-27 11:30:02,STU-0943,IT,Transport,WebPortal,MCB,CHL-016060,ACC-76539,6531.88,False,1,False,,False,False,1,None,0
+TXN-008247,2026-06-29 08:54:09,STU-0134,Biotech,Tuition,Card,HBL,CHL-008247,ACC-86981,33276.62,False,1,False,,False,False,2,None,0
+TXN-007360,2026-01-01 05:49:57,STU-0436,Data Science,Hostel,Card,MCB,CHL-007360,ACC-51678,14124.57,False,1,False,,True,True,2,None,0
+TXN-005471,2026-02-02 16:10:47,STU-0725,Data Science,Tuition,MobileApp,MCB,CHL-005471,ACC-61494,40748.19,False,1,False,,False,False,2,None,0
+TXN-015538,2026-01-16 20:53:10,STU-0389,Data Science,Library,WebPortal,HBL,CHL-015538,ACC-44577,2076.79,False,1,False,,True,False,2,None,0
+TXN-023057,2026-05-24 08:04:35,STU-0605,IT,Hostel,WebPortal,HBL,CHL-023057,ACC-60043,19244.34,False,1,False,,False,False,3,None,0
+TXN-024482,2026-02-28 09:18:00,STU-1195,CS,Tuition,WebPortal,MCB,CHL-024482,ACC-96954,36835.3,False,1,False,,False,False,2,None,0
+TXN-005837,2026-05-08 14:17:03,STU-0018,Biotech,Transport,WebPortal,NBP,CHL-005837,ACC-99904,9193.6,False,5,False,,True,True,5,Shared_Payer_Account,1
+TXN-019998,2026-02-06 11:38:33,STU-0341,Biotech,Tuition,MobileApp,Allied,CHL-019998,ACC-18028,21434.11,False,1,False,,False,False,2,None,0
+TXN-006902,2026-04-26 04:23:52,STU-0322,CS,Exam,BankChallan,Meezan,CHL-006902,ACC-72145,5084.05,False,1,False,,False,False,1,None,0
+TXN-004673,2026-03-08 12:32:57,STU-0498,Business,Transport,MobileApp,Allied,CHL-004673,ACC-82600,10562.54,False,1,False,,False,False,2,None,0
+TXN-010479,2026-02-22 18:56:29,STU-0545,Biotech,Exam,MobileApp,HBL,CHL-010479,ACC-62834,4781.7,False,1,False,,False,False,2,None,0
+TXN-024709,2026-06-28 22:59:09,STU-0279,Agronomy,Transport,MobileApp,MCB,CHL-024709,ACC-78495,7639.5,False,1,False,,False,False,3,None,0
+TXN-009787,2026-02-06 02:24:47,STU-0963,Agronomy,Tuition,MobileApp,Meezan,CHL-009787,ACC-69167,41612.54,False,1,False,,False,False,3,None,0
+TXN-002400,2026-04-12 22:56:13,STU-0021,Business,Tuition,WebPortal,HBL,CHL-002400,ACC-55757,36099.77,False,1,False,,True,False,2,None,0
+TXN-006573,2026-03-17 18:57:26,STU-1067,CS,Hostel,MobileApp,HBL,CHL-006573,ACC-22996,23272.42,False,1,False,,False,False,1,None,0
+TXN-011672,2026-03-27 04:55:10,STU-0039,IT,Tuition,WebPortal,Meezan,CHL-011672,ACC-73200,35636.02,False,1,False,,False,False,3,None,0
+TXN-024732,2026-05-16 15:58:55,STU-0546,CS,Tuition,WebPortal,Allied,CHL-024732,ACC-51080,34638.2,False,1,False,,False,False,1,None,0
+TXN-013082,2026-04-04 05:43:28,STU-0519,IT,Tuition,WebPortal,Allied,CHL-013082,ACC-11945,45103.29,False,1,False,,False,False,3,None,0
+TXN-010274,2026-03-03 07:32:22,STU-0305,Data Science,Exam,WebPortal,HBL,CHL-010274,ACC-51754,3414.6,False,1,False,,True,False,2,None,0
+TXN-016983,2026-04-24 03:24:07,STU-1093,CS,Tuition,WebPortal,HBL,CHL-016983,ACC-60316,36572.9,False,1,False,,False,False,2,None,0
+TXN-013911,2026-03-07 15:42:35,STU-0114,Biotech,Tuition,Card,HBL,CHL-013911,ACC-75199,40960.71,False,2,False,,False,False,4,None,0
+TXN-023258,2026-01-26 11:05:45,STU-0299,Agronomy,Exam,BankChallan,MCB,CHL-023258,ACC-84321,4746.21,False,1,False,,False,False,3,None,0
+TXN-010289,2026-06-11 06:18:11,STU-0958,Agronomy,Tuition,Card,UBL,CHL-010289,ACC-73157,19500.09,False,1,False,,False,False,1,None,0
+TXN-011234,2026-01-13 08:56:58,STU-0120,Business,Tuition,Card,NBP,CHL-011234,ACC-45893,36272.32,False,1,False,,False,False,3,None,0
+TXN-002896,2026-04-23 16:16:29,STU-0626,IT,Hostel,Card,MCB,CHL-002896,ACC-84865,19043.24,False,1,False,,False,False,1,None,0
+TXN-000459,2026-06-01 08:13:41,STU-0937,IT,Hostel,BankChallan,HBL,CHL-000459,ACC-62634,19519.85,False,1,False,,False,False,2,None,0
+TXN-024561,2026-02-06 08:16:25,STU-0911,Biotech,Tuition,WebPortal,MCB,CHL-024561,ACC-94060,38277.25,False,1,False,,False,False,3,None,0
+TXN-010597,2026-04-10 17:21:51,STU-0886,Agronomy,Lab,MobileApp,HBL,CHL-010597,ACC-12123,5309.57,False,1,False,,False,True,2,None,0
+TXN-007244,2026-01-27 14:15:26,STU-0154,IT,Hostel,WebPortal,NBP,CHL-007244,ACC-30174,18480.67,False,1,False,,False,False,1,None,0
+TXN-024408,2026-03-11 11:09:30,STU-0268,Agronomy,Tuition,MobileApp,Meezan,CHL-024408,ACC-98176,43289.99,False,1,False,,False,False,1,None,0
+TXN-023416,2026-01-18 03:52:02,STU-0188,CS,Tuition,Card,HBL,CHL-023416,ACC-57597,37440.08,False,1,False,,True,False,3,None,0
+TXN-001311,2026-04-05 08:30:49,STU-0028,CS,Exam,MobileApp,MCB,CHL-001311,ACC-24252,5144.34,False,1,False,,False,False,2,None,0
+TXN-019958,2026-06-27 11:44:29,STU-0819,CS,Tuition,MobileApp,Allied,CHL-019958,ACC-95729,28506.24,False,1,False,,False,False,2,None,0
+TXN-020004,2026-01-29 06:49:43,STU-0223,Biotech,Tuition,WebPortal,MCB,CHL-020004,ACC-79312,34988.21,False,1,False,,False,False,2,None,0
+TXN-015927,2026-04-14 21:28:08,STU-1145,CS,Tuition,WebPortal,MCB,CHL-015927,ACC-75337,36551.25,False,1,False,,False,False,2,None,0
+TXN-011865,2026-02-11 01:42:21,STU-1097,IT,Tuition,Card,Allied,CHL-011865,ACC-77903,29968.73,False,1,False,,False,False,2,None,0
+TXN-018586,2026-01-19 05:56:25,STU-0195,Agronomy,Tuition,Card,Meezan,CHL-018586,ACC-95949,41718.3,False,1,False,,False,False,2,None,0
+TXN-008058,2026-03-12 03:49:21,STU-0172,CS,Exam,WebPortal,HBL,CHL-008058,ACC-65758,4907.77,False,1,False,,False,False,2,None,0
+TXN-012602,2026-01-30 03:06:09,STU-1095,Agronomy,Tuition,MobileApp,NBP,CHL-012602,ACC-47130,44396.02,False,1,False,,False,False,1,None,0
+TXN-019903,2026-04-22 12:02:46,STU-0118,IT,Tuition,MobileApp,Meezan,CHL-019903,ACC-89894,31611.29,False,1,False,,False,False,1,None,0
+TXN-016530,2026-05-12 14:50:14,STU-0469,CS,Tuition,WebPortal,MCB,CHL-016530,ACC-31525,36618.91,False,1,False,,False,False,2,None,0
+TXN-020248,2026-06-21 00:37:17,STU-0450,IT,Tuition,MobileApp,NBP,CHL-020248,ACC-73792,34070.56,False,1,False,,False,False,4,None,0
